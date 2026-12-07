@@ -1,5 +1,5 @@
-# name = "Raj Sharma"
-# roll_no = "23EARCS117"
+# name = "Riddhi Parihar"
+# roll_no = "23EARCS125"
 # year="4 th"
 # college_name = "Arya College of Engineering & I.T."
 
@@ -9,8 +9,8 @@
 # print("College Name:", college_name)
 
 # student = {
-#     "name": "Raj Sharma",
-#     "roll_no": "23EARCS117",
+#     "name": "Riddhi parihar",
+#     "roll_no": "23EARCS125",
 #     "year": "4th",
 #     "college": "Arya College of Engineering & I.T."
 # }
